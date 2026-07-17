@@ -1,0 +1,245 @@
+/* all commone css start  */
+*{
+margin: 0 ;
+padding: 0;
+outline: 0 ;
+box-sizing: border-box;
+font-family: "Oswald", sans-serif;
+}
+ul,ol {
+list-style-type: none;
+}
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p {
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+.container {
+    width: 1320px;
+    margin: 0 auto;
+}
+/* all commone css end  */
+
+/* Header part start  */
+#headerPart {
+    padding: 30px 0;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+
+}
+.logowithmenu {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    width: 15%;
+}
+.menu { 
+    width: 70%;
+}
+.icons {
+    width: 15%;
+}
+.menu ul {
+    display: flex;
+   column-gap: 35px;
+   color: #ddd;
+}
+.menu ul li a {
+   font-size: 16px;
+   font-weight: 400px;
+   color: #ddd;
+}
+.icons {
+    display: flex;
+    align-items: center;
+    color: #ddd;
+    column-gap: 15px;
+    font-size: 25px;
+}
+.flexIcon {
+display: flex;
+column-gap: 5px;
+align-items: center;
+}
+.flexIcon i {
+    font-size: 14px;
+}
+ .flexIcon span {
+    font-size: 16px;
+    font-weight: 400px;
+ }
+/* Header part end */
+
+/* banner part start  */
+#bannerPart {
+    padding-top: 345px;
+    padding-bottom: 100px;
+    background: url(../images/banner\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.bannerContent {
+    color: #ddd;
+}
+.bannerContent h4 {
+    font-size: 27px;
+    font-weight: 400px;
+}
+.bannerContent h1 {
+    font-size: 60px;
+    font-weight: 600px;
+    padding-top: 30px;
+    padding-bottom: 140px;
+}
+    .bannerContent h1::before {
+	position: absolute;
+	background: #ddd;
+	content: "";
+	height: 4px;
+	width: 90px;
+	left: 701px;
+	top: 444px;
+}
+
+.bannerContent a {
+    font-size: 16px;
+    font-weight: 400px;
+    color: #000;
+    padding: 10px 15px;
+    background: #ddd;
+}
+.bannericons {
+    margin-top: 295px;
+display: flex;
+align-items: center;
+column-gap: 5px;
+color: #ddd;
+}
+.bannericons i {
+    font-size: 35px;
+}
+/* banner part end */
+
+/* About part start  */
+#aboutPart { 
+padding-top: 35px;
+padding-bottom: 80px;
+background: #121212;
+}
+
+.aboutFlex {
+display: flex;
+}
+
+.aboutLeft {
+width: 60%;
+}
+
+.aboutRight {
+	width: 40%;
+	color: #ddd;
+	padding-top: 165px;
+}
+.aboutLeft h3 {
+    font-size: 38px;
+    font-weight: 600px;
+    color: #ddd;
+    width: 518px;
+    line-height: 50px;
+    position: relative;
+    margin-bottom: 55px;
+}
+.aboutLeft h3::after {
+	position: absolute;
+	background: red;
+	content: "";
+	height: 4px;
+	width: 90px;
+	left: 199px;
+	top: 88px;
+}
+.aboutRight h3 {
+    font-size: 27px;
+    font-weight: 600px;
+    padding-bottom: 20px;
+}
+.aboutRight ul li {
+padding-bottom: 5px;
+font-size: 18px;
+font-weight: 400px;
+font-family: "Barlow Condensed", sans-serif !important ;
+}
+.aboutRight ul li i {
+    color: red;
+    margin-right: 10px; 
+}
+.aboutRight p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+    padding: 10px o;
+}
+.aboutRight a {
+    font-size: 16px;
+    font-weight: 400px;
+    color: #ddd;
+    padding: 15px 25px;
+    background: #212121;
+}
+    .counterUpFlex {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+        column-gap: 19px;
+    }
+.counterItem {
+    width: 25%;
+    padding: 26px 95px;
+    background: #212121;
+    border-radius: 0 50px 0 50px;
+    text-align: center;
+    color: #ddd;
+}
+.counterItem h3 {
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Barlow Condensed", sans-serif !important ;
+    padding-bottom: 30px;
+}
+.counterItem h3 i{
+    color: red;
+    font-size: 12px;
+}
+.counterItem p {
+    font-size: 18px;
+    font-weight: 300;
+}
+/* About part end */
+
+/* All gaming part start  */
+
+
+
+
+
+
+
+/* All gaming part end */
+/* Header part start  */
+/* Header part end */
+/* Header part start  */
+/* Header part end */
+/* Header part start  */
+/* Header part end */
+/* Header part start  */
+/* Header part end */
+/* Header part start  */
+/* Header part end */
